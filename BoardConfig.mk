@@ -1,4 +1,4 @@
-DEVICE_PATH := device/samsung/m12
+DEVICE_PATH := device/samsung/a12s
 
 # Architecture
 TARGET_ARCH := arm64
@@ -48,7 +48,7 @@ TW_CUSTOM_CLOCK_POS := "300"
 TW_CUSTOM_BATTERY_POS := "750"
 
 # Version
-TW_DEVICE_VERSION := SavedByLight M12
+TW_DEVICE_VERSION := SavedByLight a12s
 
 # Inherit from common tree
 include device/samsung/universal3830-common/BoardConfigCommon.mk
